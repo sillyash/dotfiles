@@ -3,6 +3,7 @@ binds {
     Mod+D       repeat=false    { spawn "fuzzel"; }
     Mod+E       repeat=false    { quit; }
     XF86Favorites               { toggle-overview; }
+    Mod+T       repeat=false    { spawn "darkman" "toggle"; }
 }
 
 include "workspace.kdl"

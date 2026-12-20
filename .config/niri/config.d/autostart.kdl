@@ -1,7 +1,7 @@
 spawn-at-startup "/bin/mako"
 spawn-at-startup "/bin/waybar"
 spawn-at-startup "/usr/lib/geoclue-2.0/demos/agent"
-spawn-at-startup "/home/evag/.local/bin/awww-daemon" "--namespace" "wallpaper"
+spawn-at-startup "/usr/bin/awww-daemon" "--namespace" "wallpaper"
 spawn-at-startup "/bin/darkman" "run"
 spawn-at-startup "/usr/lib/pam_kwallet_init"
 spawn-at-startup "/bin/gammastep-indicator"

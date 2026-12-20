@@ -1,4 +1,4 @@
 #!/bin/bash
 
-$HOME/.local/bin/awww img $HOME/Wallpapers/catch-light.webp -t wipe --transition-fps 60 --transition-duration 1 --namespace wallpaper 
+/usr/bin/awww img $HOME/Wallpapers/light.png -t wipe --transition-fps 60 --transition-duration 1 --namespace wallpaper 
 

@@ -10,7 +10,7 @@
   "modules-left": [
     "power-profiles-daemon",
     "clock",
-    "hyprland/workspaces",
+    "niri/workspaces",
     "custom/media"
   ],
   "modules-center": [],
@@ -155,14 +155,14 @@
     "format-alt": "{ifname}: {ipaddr}/{cidr}",
   },
   "custom/mullvad": {
-    "exec": "/home/evag/Projects/waybar-mullvad/mullvad",
+    "exec": "~/Projects/waybar-mullvad/mullvad",
     "return-type": "json",
     "interval": 2,
-    "on-click": "/home/evag/Projects/waybar-mullvad/connect",
+    "on-click": "~/Projects/waybar-mullvad/connect",
     "on-click-middle": "/bin/mullvad-vpn",
     "on-click-right": "/bin/mullvad disconnect"
   },
-  "hyprland/workspaces": {
+  "niri/workspaces": {
     "active-only": false,
   }
 }
